@@ -1,4 +1,4 @@
-Help on module read_dicoms:
+# Help on module read_dicoms.py
 
 NAME
     read_dicoms
@@ -41,5 +41,3 @@ FUNCTIONS
 
 FILE
     /Users/bkhardy/Developer/GitHub/flow_tools/read_dicoms.py
-
-

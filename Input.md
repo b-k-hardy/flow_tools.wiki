@@ -1,6 +1,9 @@
 # Input Options and Directory Structure
+
 *Here is an overview of how the code assumes directories are stuctured.*
+
 ## Tree of sample directory
+
 ├── 00000099\
 ├── 0000029C\
 ├── 0000048D\
